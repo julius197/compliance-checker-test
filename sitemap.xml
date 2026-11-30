@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://test.checker.automatilabs.de/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://test.checker.automatilabs.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://test.checker.automatilabs.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://test.checker.automatilabs.de/"/>
+  </url>
+  <url>
+    <loc>https://test.checker.automatilabs.de/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://test.checker.automatilabs.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://test.checker.automatilabs.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://test.checker.automatilabs.de/"/>
+  </url>
+</urlset>
