@@ -1,0 +1,16 @@
+{
+  "name": "Compliance Checker",
+  "short_name": "Compliance Checker",
+  "description": "KYC- und GwG-Prüfung für Geschäftspartner – Register, wirtschaftlich Berechtigte, Sanktionslisten und Unterlagen in einer Akte.",
+  "lang": "de",
+  "id": "/heute",
+  "start_url": "/heute",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#F6F8F7",
+  "background_color": "#F6F8F7",
+  "icons": [
+    { "src": "/marke/symbol-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/marke/symbol-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
