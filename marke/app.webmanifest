@@ -1,6 +1,6 @@
 {
-  "name": "Compliance Checker",
-  "short_name": "Compliance Checker",
+  "name": "Compliance Checker (Test)",
+  "short_name": "Checker Test",
   "description": "KYC- und GwG-Prüfung für Geschäftspartner – Register, wirtschaftlich Berechtigte, Sanktionslisten und Unterlagen in einer Akte.",
   "lang": "de",
   "id": "/heute",
@@ -10,7 +10,45 @@
   "theme_color": "#F6F8F7",
   "background_color": "#F6F8F7",
   "icons": [
-    { "src": "/marke/symbol-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/marke/symbol-512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "/marke/app-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/marke/app-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/marke/app-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Neue Prüfung",
+      "url": "/pruefungen/neu",
+      "icons": [
+        {
+          "src": "/marke/app-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Geschäftspartner",
+      "url": "/partner",
+      "icons": [
+        {
+          "src": "/marke/app-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }
